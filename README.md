@@ -344,9 +344,3 @@ What the fields mean:
 GPL3.
 
 ---
-
-### That’s it!
-
-* Put a marker on pages that need predictable refreshes.
-* Use namespace defaults for whole sections of your wiki.
-* Let your readers know **exactly when** the next refresh happens.
